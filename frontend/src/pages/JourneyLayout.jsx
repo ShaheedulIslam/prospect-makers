@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Navigate, Outlet, useLocation, useNavigate } from 'react-router'
 import Stepper from '../components/Stepper'
-import { STEPS } from '../journey/steps'
+import { STEPS } from '../steps'
 
 //this is the frame around the whole journey
 // it works out which step the user is at
@@ -44,7 +44,7 @@ export default function JourneyLayout() {
 
     return (
     <>
-      // The progress bar with circles and bar in middle. 
+      {/* The progress bar with circles and bar in middle. */}
       <Stepper currentIndex={current} furthestIndex={furthest} />
 
       {/* <Outlet /> is the slot where the page matching the URL appears

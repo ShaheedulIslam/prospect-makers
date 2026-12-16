@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import { STEPS } from '../journey/steps'
+import { STEPS } from '../steps'
 import './Stepper.css'
 
 // this component is the navigation bar of the three steps. they are each a circle and there is a line running through the middle

@@ -13,7 +13,21 @@ export default function StepNavigation({ canContinue = true }) {
 
   return (
     <div className="step-navigation">
-      <h1>testing</h1>
+      {/* Back shows on every step except the first.
+          type="button" stops it submitting a surrounding <form>. */}
+      {!isFirst && (
+        <button type="button" onClick={goBack}>
+          Back
+        </button>
+      )}
+
+      {/* Continue shows on every step except the last.
+          A page can disable it by passing canContinue={false}. */}
+      {!isLast && (
+        <button type="button" onClick={goNext} disabled={!canContinue}>
+          Continue
+        </button>
+      )}
     </div>
   )
 }

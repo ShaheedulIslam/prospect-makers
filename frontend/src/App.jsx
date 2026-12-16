@@ -1,8 +1,9 @@
 import { Routes, Route, Navigate } from 'react-router'
 import JourneyLayout from './pages/JourneyLayout'
 import FinancesPage from './pages/FinancesPage'
-import DestinationsPage from './pages/DestinationsPage'
+import DestinationsPage from './pages/LocationsPage'
 import ResultsPage from './pages/ResultsPage'
+import DemoPage from './pages/DemoPage'
 
 function App() {
 
