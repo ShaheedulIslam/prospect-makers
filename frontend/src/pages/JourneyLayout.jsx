@@ -19,5 +19,47 @@ export default function JourneyLayout() {
     const { pathname } = useLocation()
     const navigate = useNavigate()
 
-    
+    // our url should match out steps name
+    const current = STEPS.findIndex((s) => s.path === pathname)
+
+    //below prevents skipping ahead if the user types /[STEPNAME] into the url
+    if (current > furthest) return <Navigate to={STEPS[furthest].path} replace />
+
+    //defining the next and back functionality (i.e. we have to newly define what is the furthest step we are at
+    // and we have to ensure a valid move is being made)
+    function goNext() {
+        //never let it go past the final step
+        const next = Math.min(current + 1, STEPS.length - 1)
+
+        //checking in the scenario that we have been going back and are not returning to og position
+        setFurthest((f) => Math.max(f, next))
+
+        navigate(STEPS[next].path)
+
+    }
+
+    function goBack() {
+        if (current > 0) navigate(STEPS[current - 1].path)
+    }
+
+    return (
+    <>
+      // The progress bar with circles and bar in middle. 
+      <Stepper currentIndex={current} furthestIndex={furthest} />
+
+      {/* <Outlet /> is the slot where the page matching the URL appears
+          (FinancesPage, DestinationsPage or ResultsPage). */}
+      <Outlet
+        context={{
+          goNext,
+          goBack,
+          // used to know when to hide the back or continue button
+          isFirst: current === 0,
+          isLast: current === STEPS.length - 1,
+        }}
+      />
+    </>
+  )
+
+
 }
