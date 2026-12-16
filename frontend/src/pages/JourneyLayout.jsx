@@ -50,10 +50,10 @@ export default function JourneyLayout() {
         <main className="journey__panel">
         <Outlet
             context={{
-            goNext,
-            goBack,
-            isFirst: current === 0,
-            isLast: current === STEPS.length - 1,
+                goNext,
+                goBack,
+                isFirst: current === 0,
+                isLast: current === STEPS.length - 1,
             }}
         />
         </main>
