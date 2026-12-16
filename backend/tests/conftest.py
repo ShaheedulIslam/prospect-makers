@@ -12,9 +12,9 @@ def client():
 # Gives each test an empty set of tables. Only ever touches prospect_test.
 @pytest.fixture
 def db():
-    database = DatabaseConnection(test_mode=True)
+    database = DatabaseConnection(test_mode=True)  # use prospect_test
     database.connect()
-    database.seed("sql/reset.sql")
-    database.seed("sql/schema.sql")
-    yield database
-    database.connection.close()
+    database.seed("sql/reset.sql")   # drop the old tables
+    database.seed("sql/schema.sql")  # create fresh, empty ones
+    yield database  # the test runs here
+    database.connection.close()  # tidy up after the test
