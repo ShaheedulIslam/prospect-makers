@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import PythonDemo from './PythonDemo'
+import PythonDemo from '../components/PythonDemo'
 
 // all our tests involve making fake fetch functions. this ensures it gets reset after every test
 afterEach(() => {
