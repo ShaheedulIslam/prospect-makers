@@ -34,7 +34,38 @@ CREATE TABLE district (
 
 -- ============================================================
 -- 04 search (Zdravko)  -- references app_user
--- TODO: paste CREATE TABLE search here
+-- store the rental preferences for each saved search
+CREATE TABLE search (
+
+    id SERIAL PRIMARY KEY,
+    -- link each search to an existing user
+    user_id INTEGER NOT NULL REFERENCES app_user(id)
+        -- deleting a user also deletes their saved searches
+        ON DELETE CASCADE,
+    -- allow users to give their search a descriptive name
+    -- use 'My search' if no name is provided
+    name TEXT NOT NULL DEFAULT 'My search',
+    -- store the maximum monthly rental budget in whole pounds
+    monthly_rent_budget INTEGER NOT NULL
+        -- reject zero and negative budgets
+        CHECK (monthly_rent_budget > 0),
+
+    -- only accept property categories supported by the rent table
+    bedrooms TEXT NOT NULL
+        CHECK (bedrooms IN (
+            'room',
+            'studio',
+            'one_bed',
+            'two_bed',
+            'three_bed'
+        )),
+
+    -- keep track of when the search was originally saved
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    -- allow searches to be sorted by most recently edited
+    -- the application needs to update this whenever a search is edited
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
 -- ============================================================
 
 
