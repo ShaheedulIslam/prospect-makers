@@ -1,0 +1,296 @@
+code,display_name,borough,all_boroughs,latitude,longitude
+BR1,"BR1 · Bromley, Bickley",Bromley,Bromley; Lewisham,51.4120258874801,0.020926554675118864
+BR2,"BR2 · Hayes, Keston",Bromley,Bromley,51.38725143781091,0.02237934328358207
+BR3,"BR3 · Beckenham, Elmers End",Bromley,Bromley; Croydon; Lewisham,51.40463823733335,-0.029743336888888847
+BR4,BR4 · West Wickham,Bromley,Bromley,51.374976997311855,-0.008288462365591399
+BR5,"BR5 · Petts Wood, St Mary Cray",Bromley,Bromley,51.39171643622721,0.10339808467309758
+BR6,"BR6 · Orpington, Farnborough",Bromley,Bromley,51.36511569074885,0.09114904140969175
+BR7,BR7 · Chislehurst,Bromley,Bromley; Greenwich,51.41501069999996,0.06545722608695655
+BR8,"BR8 · Swanley, Hextable",Bromley,Bromley,51.39868235173823,0.1745380000000001
+CM13,"CM13 · Brentwood, Great Warley",Havering,Havering,51.61495653703705,0.3382897450142446
+CM14,"CM14 · Brentwood, Warley",Havering,Havering,51.618639616883115,0.29156086038961065
+CR0,"CR0 · Croydon, Addiscombe",Croydon,Croydon; Sutton,51.3732575496239,-0.07797060300967372
+CR2,"CR2 · South Croydon, Sanderstead",Croydon,Croydon,51.34782931224894,-0.08201245783132535
+CR3,"CR3 · Caterham, Whyteleafe",Croydon,Croydon,51.28838362727274,-0.08263688311688318
+CR4,CR4 · Mitcham,Croydon,Croydon; Lambeth; Merton; Sutton,51.4043944566411,-0.1591433293084524
+CR5,"CR5 · Coulsdon, Chipstead",Croydon,Croydon; Sutton,51.31095464142857,-0.1413356585714286
+CR6,CR6 · Warlingham,Bromley,Bromley; Croydon,51.30952065758752,-0.052912630350194535
+CR7,CR7 · Thornton Heath,Croydon,Croydon; Merton,51.39929573563221,-0.10671511494252878
+CR8,"CR8 · Purley, Kenley",Croydon,Croydon; Sutton,51.33184791780814,-0.11436609589041098
+DA1,"DA1 · Dartford, Crayford",Bexley,Bexley,51.44808732385474,0.20953169589257442
+DA14,"DA14 · Sidcup, Foots Cray",Bexley,Bexley; Bromley,51.42493326666666,0.11202525686274503
+DA15,"DA15 · Sidcup, Blackfen",Bexley,Bexley; Greenwich,51.44159432665333,0.0980662945891784
+DA16,DA16 · Welling,Bexley,Bexley; Greenwich,51.4648418745583,0.10617694522968209
+DA17,DA17 · Belvedere,Bexley,Bexley,51.48649214619881,0.14878060818713457
+DA18,"DA18 · Erith Marshes, Thamesmead",Bexley,Bexley,51.49428122058823,0.13628858823529416
+DA5,"DA5 · Bexley, Albany Park",Bexley,Bexley,51.44063349886104,0.1455593758542141
+DA6,DA6 · Bexleyheath,Bexley,Bexley,51.455047808,0.13929075999999999
+DA7,"DA7 · Bexleyheath, Barnehurst",Bexley,Bexley,51.46565592581612,0.1461984139465874
+DA8,"DA8 · Erith, Slade Green",Bexley,Bexley,51.475785111450435,0.17556348396946578
+E1,"E1 · Whitechapel, Spitalfields",City of London,City of London; Hackney; Tower Hamlets,51.51738594459098,-0.05935232783641172
+E10,E10 · Leyton,Waltham Forest,Waltham Forest,51.56771586161442,-0.01436895057660623
+E11,"E11 · Leytonstone, Wanstead",Redbridge,Redbridge; Waltham Forest,51.568698116389584,0.013567135391923977
+E12,E12 · Manor Park,Newham,Newham; Redbridge,51.55072600252521,0.053073047979798
+E13,E13 · Plaistow,Newham,Newham,51.5278733241852,0.026664670668953706
+E14,"E14 · Canary Wharf, Poplar",Tower Hamlets,Tower Hamlets,51.50615636955387,-0.018127351706036743
+E15,E15 · Stratford,Hackney,Hackney; Newham; Tower Hamlets; Waltham Forest,51.54026645308639,0.0032100975308641984
+E16,"E16 · Canning Town, North Woolwich",Newham,Newham,51.51034913358411,0.030003302916274666
+E17,E17 · Walthamstow,Waltham Forest,Waltham Forest,51.586962373612096,-0.020836273024167205
+E18,E18 · South Woodford,Redbridge,Redbridge,51.59277531955924,0.025010600550964202
+E1W,E1W · Wapping,Tower Hamlets,Tower Hamlets,51.50945754041562,-0.05889157967667437
+E2,"E2 · Bethnal Green, Haggerston",Hackney,Hackney; Tower Hamlets,51.52964192747704,-0.06261977323799786
+E20,E20 · Olympic Park,Hackney,Hackney; Newham; Tower Hamlets; Waltham Forest,51.546316931623885,-0.010648200854700855
+E3,"E3 · Bow, Bromley-by-Bow",Newham,Newham; Tower Hamlets,51.528101626700575,-0.02482506972789116
+E4,"E4 · Chingford, Highams Park",Waltham Forest,Waltham Forest,51.62173832886598,-0.005728018556701031
+E5,E5 · Clapton,Hackney,Hackney; Waltham Forest,51.5592725324283,-0.05356638009049773
+E6,"E6 · East Ham, Beckton",Newham,Newham,51.52653419480522,0.05385220995670986
+E7,E7 · Forest Gate,Newham,Newham; Redbridge; Waltham Forest,51.547129324022386,0.02748808007448787
+E8,"E8 · Hackney, Dalston",Hackney,Hackney; Islington; Tower Hamlets,51.54379357181935,-0.06611055266757875
+E9,"E9 · Homerton, Hackney Wick",Hackney,Hackney; Tower Hamlets,51.544008611111074,-0.04173378654970759
+EC1A,EC1A · Smithfield,City of London,City of London; Islington,51.52053306060618,-0.10417533333333336
+EC1M,"EC1M · Clerkenwell, Farringdon",Camden,Camden; City of London; Islington,51.52129713690476,-0.10229637500000001
+EC1N,EC1N · Hatton Garden,Camden,Camden; City of London,51.51990914193546,-0.10880771612903224
+EC1R,"EC1R · Finsbury, Clerkenwell",Camden,Camden; Islington,51.52504035471701,-0.10833813207547173
+EC1V,"EC1V · Old Street, Finsbury",Hackney,Hackney; Islington,51.52680119087138,-0.09778090041493784
+EC1Y,"EC1Y · St Luke's, Bunhill",City of London,City of London; Islington,51.523070172413824,-0.09221863218390806
+EC2A,EC2A · Shoreditch,City of London,City of London; Hackney; Islington,51.52369311275971,-0.08547551038575683
+EC2M,"EC2M · Liverpool Street, Broadgate",City of London,City of London; Hackney; Islington; Tower Hamlets,51.51856072839508,-0.08616248765432095
+EC2N,EC2N · Old Broad Street,City of London,City of London; Islington,51.51580008695653,-0.08580304347826088
+EC2R,EC2R · Bank,City of London,City of London; Islington,51.51628358333331,-0.09109923611111113
+EC2V,EC2V · Guildhall,City of London,City of London; Islington,51.51540801010102,-0.09362031313131314
+EC2Y,EC2Y · Barbican,City of London,City of London; Islington,51.519493505617966,-0.09352849438202247
+EC3A,"EC3A · St Mary Axe, Aldgate",City of London,City of London; Islington,51.51477454545454,-0.08026371212121208
+EC3M,EC3M · Fenchurch Street,City of London,City of London,51.51185411392405,-0.082087835443038
+EC3N,EC3N · Tower Hill,City of London,City of London; Tower Hamlets,51.51173662962962,-0.07660630864197532
+EC3R,EC3R · Monument,City of London,City of London; Islington,51.510531217948724,-0.083424
+EC3V,"EC3V · Cornhill, Lombard Street",City of London,City of London; Islington,51.51301384810126,-0.08574498734177215
+EC4A,EC4A · Fetter Lane,City of London,City of London; Islington; Westminster,51.51580009999998,-0.1081835272727273
+EC4M,EC4M · St Paul's,City of London,City of London; Islington,51.514316473118306,-0.09951212903225809
+EC4N,EC4N · Mansion House,City of London,City of London; Islington,51.51281145588236,-0.0913537058823529
+EC4R,EC4R · Cannon Street,City of London,City of London; Islington,51.51086996428569,-0.09041094642857142
+EC4V,EC4V · Blackfriars,City of London,City of London; Islington,51.512476018018006,-0.099996036036036
+EC4Y,EC4Y · Temple,City of London,City of London; Islington; Westminster,51.51290621138213,-0.1089469024390244
+EN1,"EN1 · Enfield Town, Bush Hill Park",Enfield,Enfield,51.65434020981235,-0.06781608037578282
+EN2,"EN2 · Enfield Chase, Crews Hill",Enfield,Enfield,51.66004629976017,-0.0943707925659474
+EN3,"EN3 · Ponders End, Enfield Lock",Enfield,Enfield,51.66023307377871,-0.0365517188434696
+EN4,"EN4 · Cockfosters, New Barnet",Barnet,Barnet; Enfield,51.64939029858653,-0.1600666484098941
+EN5,"EN5 · High Barnet, Arkley",Barnet,Barnet,51.65012565358851,-0.1981207023923441
+EN6,"EN6 · Potters Bar, Cuffley",Enfield,Enfield,51.699564022909485,-0.17610717640320742
+EN7,"EN7 · Cheshunt, Goffs Oak",Enfield,Enfield,51.71224812645919,-0.06977378599221784
+EN8,"EN8 · Waltham Cross, Cheshunt",Enfield,Enfield,51.69943049726176,-0.03381852245345022
+EN9,EN9 · Waltham Abbey,Enfield,Enfield,51.69630611224485,0.015312913994169088
+HA0,"HA0 · Wembley, Alperton",Brent,Brent; Ealing,51.551017929069744,-0.30527030232558194
+HA1,"HA1 · Harrow, Harrow on the Hill",Brent,Brent; Harrow,51.58034153020838,-0.33861635000000007
+HA2,"HA2 · South Harrow, Headstone",Harrow,Harrow,51.57374912939967,-0.36135970600414097
+HA3,"HA3 · Kenton, Wealdstone",Brent,Brent; Harrow,51.593814246434285,-0.32092398811410494
+HA4,HA4 · Ruislip,Harrow,Harrow; Hillingdon,51.570292556728226,-0.41066759630606847
+HA5,"HA5 · Pinner, Hatch End",Harrow,Harrow; Hillingdon,51.59503765173673,-0.38633236745886657
+HA6,HA6 · Northwood,Hillingdon,Hillingdon,51.6119203190014,-0.4225027475728157
+HA7,HA7 · Stanmore,Barnet,Barnet; Brent; Harrow,51.61133508028333,-0.3107565171192443
+HA8,"HA8 · Edgware, Burnt Oak",Barnet,Barnet; Brent; Harrow,51.61136092154059,-0.2738106305278175
+HA9,HA9 · Wembley Park,Brent,Brent,51.56063808349896,-0.2850732495029819
+IG1,IG1 · Ilford,Redbridge,Redbridge,51.559460922234294,0.07342961117196074
+IG11,IG11 · Barking,Barking and Dagenham,Barking and Dagenham; Newham; Redbridge,51.53443838905184,0.09388415542521993
+IG2,IG2 · Gants Hill,Redbridge,Redbridge,51.576186395631076,0.08156737864077669
+IG3,"IG3 · Seven Kings, Goodmayes",Redbridge,Redbridge,51.56318155804478,0.10281352545824844
+IG4,IG4 · Redbridge,Redbridge,Redbridge,51.580077927536216,0.051244579710144914
+IG5,IG5 · Clayhall,Redbridge,Redbridge,51.591303865546216,0.06345877310924372
+IG6,IG6 · Barkingside,Redbridge,Redbridge,51.59595352816903,0.0876564031690141
+IG7,IG7 · Chigwell,Redbridge,Redbridge,51.614276282565136,0.09600258717434866
+IG8,IG8 · Woodford Green,Redbridge,Redbridge; Waltham Forest,51.60894200125466,0.03668182559598495
+IG9,IG9 · Buckhurst Hill,Redbridge,Redbridge,51.625798920962204,0.04046628178694156
+KT1,KT1 · Kingston upon Thames,Kingston upon Thames,Kingston upon Thames; Richmond upon Thames,51.40761208442499,-0.2982750363901021
+KT17,"KT17 · Epsom, Ewell",Sutton,Sutton,51.34133728103676,-0.24920435743519753
+KT18,"KT18 · Epsom, Tattenham Corner",Kingston upon Thames,Kingston upon Thames,51.3159211552063,-0.2632967210216111
+KT19,"KT19 · Epsom, West Ewell",Kingston upon Thames,Kingston upon Thames,51.35274232191785,-0.2708191657534247
+KT2,"KT2 · Kingston upon Thames, Coombe",Kingston upon Thames,Kingston upon Thames; Richmond upon Thames,51.419045947445206,-0.2904568934306569
+KT22,KT22 · Leatherhead,Kingston upon Thames,Kingston upon Thames,51.301955913333344,-0.33961098000000045
+KT3,KT3 · New Malden,Kingston upon Thames,Kingston upon Thames; Merton,51.39965968127491,-0.25758692164674585
+KT4,KT4 · Worcester Park,Kingston upon Thames,Kingston upon Thames; Sutton,51.378381890173436,-0.24305069942196525
+KT5,"KT5 · Surbiton, Berrylands",Kingston upon Thames,Kingston upon Thames,51.3905162219251,-0.28675299732620335
+KT6,"KT6 · Surbiton, Tolworth",Kingston upon Thames,Kingston upon Thames,51.387426266398954,-0.3027993078982596
+KT7,KT7 · Thames Ditton,Kingston upon Thames,Kingston upon Thames,51.38797100387598,-0.33403590697674423
+KT8,"KT8 · East Molesey, West Molesey",Richmond upon Thames,Richmond upon Thames,51.401542258064495,-0.36289379262672794
+KT9,KT9 · Chessington,Kingston upon Thames,Kingston upon Thames,51.36380817091834,-0.303295637755102
+N1,"N1 · Angel, Islington",Camden,Camden; Hackney; Islington,51.53775822105754,-0.09696962603757116
+N10,N10 · Muswell Hill,Barnet,Barnet; Haringey,51.59493757450987,-0.1452039509803922
+N11,N11 · New Southgate,Barnet,Barnet; Enfield; Haringey,51.61373545826514,-0.13900316693944337
+N12,N12 · North Finchley,Barnet,Barnet,51.61490186962755,-0.17761743696275067
+N13,N13 · Palmers Green,Enfield,Enfield; Haringey,51.61802165909088,-0.1042378863636363
+N14,N14 · Southgate,Barnet,Barnet; Enfield,51.63442781304352,-0.13094206666666655
+N15,"N15 · South Tottenham, Seven Sisters",Hackney,Hackney; Haringey; Islington,51.58278353221277,-0.08099349579831927
+N16,N16 · Stoke Newington,Hackney,Hackney; Islington,51.56252206672605,-0.07662591459074716
+N17,N17 · Tottenham,Enfield,Enfield; Haringey; Waltham Forest,51.597747194148965,-0.07124796453900711
+N18,N18 · Upper Edmonton,Enfield,Enfield; Haringey,51.6138217536496,-0.0666381076642336
+N19,"N19 · Archway, Upper Holloway",Camden,Camden; Islington,51.56525559218748,-0.13003737499999996
+N1C,N1C · King's Cross Central,Camden,Camden,51.53693171951219,-0.12588356097560974
+N2,N2 · East Finchley,Barnet,Barnet; Haringey,51.590086902930366,-0.16927266849816844
+N20,"N20 · Whetstone, Totteridge",Barnet,Barnet,51.62924821828358,-0.17430899067164185
+N21,N21 · Winchmore Hill,Enfield,Enfield,51.63672520430106,-0.09967565412186366
+N22,N22 · Wood Green,Enfield,Enfield; Haringey,51.599783154381136,-0.11020231154381097
+N3,N3 · Finchley,Barnet,Barnet,51.600140865079375,-0.19383238888888893
+N4,N4 · Finsbury Park,Hackney,Hackney; Haringey; Islington,51.570131381171,-0.10366413662456962
+N5,N5 · Highbury,Hackney,Hackney; Islington,51.55389801690823,-0.09853866908212557
+N6,N6 · Highgate,Barnet,Barnet; Camden; Haringey; Islington,51.57322367813766,-0.14617376923076905
+N7,N7 · Holloway,Camden,Camden; Islington,51.5533635687361,-0.1182992050997783
+N8,"N8 · Crouch End, Hornsey",Brent,Brent; Haringey; Islington,51.58299157285717,-0.11994873571428565
+N9,N9 · Lower Edmonton,Enfield,Enfield,51.62851194406393,-0.058053679223744215
+NW1,"NW1 · Camden Town, Regent's Park",Camden,Camden; Westminster,51.53339879746855,-0.1438461097046407
+NW10,"NW10 · Willesden, Harlesden",Brent,Brent; Ealing; Hammersmith and Fulham,51.54117757274202,-0.24819400919415885
+NW11,NW11 · Golders Green,Barnet,Barnet,51.57836885834337,-0.19740656662665032
+NW2,"NW2 · Cricklewood, Dollis Hill",Barnet,Barnet; Brent; Camden,51.558325961019484,-0.22014722863568198
+NW3,"NW3 · Hampstead, Belsize Park",Barnet,Barnet; Camden,51.55235425644915,-0.17254228983308043
+NW4,NW4 · Hendon,Barnet,Barnet,51.587337424802165,-0.22422703034300775
+NW5,NW5 · Kentish Town,Camden,Camden; Islington,51.55172725363144,-0.14511639217876973
+NW6,"NW6 · Kilburn, West Hampstead",Brent,Brent; Camden; Westminster,51.54218745228852,-0.19623804732350653
+NW7,NW7 · Mill Hill,Barnet,Barnet,51.61468217499997,-0.23377493875000022
+NW8,NW8 · St John's Wood,Brent,Brent; Camden; Westminster,51.532254753293486,-0.17429271976047894
+NW9,"NW9 · Kingsbury, The Hyde",Barnet,Barnet; Brent; Harrow,51.5881857363452,-0.25471435738368153
+RM1,RM1 · Romford,Havering,Havering,51.582890042553174,0.18350958220502908
+RM10,"RM10 · Dagenham, Becontree",Barking and Dagenham,Barking and Dagenham,51.54489111320756,0.1579090566037735
+RM11,RM11 · Hornchurch,Havering,Havering,51.571179024475484,0.21872491608391595
+RM12,"RM12 · Hornchurch, Elm Park",Havering,Havering,51.552566511182086,0.20755448402555932
+RM13,RM13 · Rainham,Havering,Havering,51.52506427921083,0.19205809104704108
+RM14,RM14 · Upminster,Havering,Havering,51.55698588673135,0.2655010857605182
+RM15,"RM15 · South Ockendon, Aveley",Havering,Havering,51.508839677137914,0.27624333333333345
+RM2,RM2 · Gidea Park,Havering,Havering,51.58429906343284,0.20340729104477617
+RM3,"RM3 · Harold Hill, Harold Wood",Havering,Havering,51.60194413651137,0.22452638136511385
+RM4,RM4 · Havering-atte-Bower,Havering,Havering,51.64120005000002,0.159319725
+RM5,RM5 · Collier Row,Barking and Dagenham,Barking and Dagenham; Havering; Redbridge,51.60128277894731,0.1647714342105262
+RM6,RM6 · Chadwell Heath,Barking and Dagenham,Barking and Dagenham; Redbridge,51.57584561509439,0.12959811698113194
+RM7,"RM7 · Romford, Rush Green",Barking and Dagenham,Barking and Dagenham; Havering,51.575184081881574,0.16853443031358925
+RM8,"RM8 · Dagenham, Becontree Heath",Barking and Dagenham,Barking and Dagenham; Redbridge,51.557134117546866,0.12933607325383295
+RM9,"RM9 · Dagenham, Castle Green",Barking and Dagenham,Barking and Dagenham; Havering,51.54023175922668,0.13467717047451688
+SE1,"SE1 · Bankside, South Bank",Lambeth,Lambeth; Southwark,51.499161884960294,-0.0914379203187253
+SE10,SE10 · Greenwich,Greenwich,Greenwich; Lewisham,51.484919616018885,0.0007608963486454654
+SE11,SE11 · Kennington,Lambeth,Lambeth; Southwark,51.489778848790344,-0.11157043951612887
+SE12,"SE12 · Lee, Grove Park",Bromley,Bromley; Greenwich; Lewisham,51.444527583657646,0.01985447859922182
+SE13,"SE13 · Lewisham, Hither Green",Greenwich,Greenwich; Lewisham,51.45964327891158,-0.009657172789115653
+SE14,SE14 · New Cross,Lewisham,Lewisham; Southwark,51.47595264916469,-0.042267415274463004
+SE15,"SE15 · Peckham, Nunhead",Lewisham,Lewisham; Southwark,51.472824877926385,-0.06555648662207367
+SE16,"SE16 · Rotherhithe, Bermondsey",Lewisham,Lewisham; Southwark,51.49656729177972,-0.05314195844625105
+SE17,"SE17 · Walworth, Elephant and Castle",Southwark,Southwark,51.48834962919715,-0.09339303941605838
+SE18,"SE18 · Woolwich, Plumstead",Greenwich,Greenwich,51.484477622161165,0.0723378423950447
+SE19,"SE19 · Upper Norwood, Crystal Palace",Bromley,Bromley; Croydon; Lambeth; Southwark,51.41795815666663,-0.08610893666666662
+SE2,SE2 · Abbey Wood,Bexley,Bexley; Greenwich,51.489899822894174,0.11625974298056159
+SE20,"SE20 · Penge, Anerley",Bromley,Bromley,51.41220388016523,-0.05950353719008271
+SE21,SE21 · Dulwich,Lambeth,Lambeth; Southwark,51.438957179054015,-0.08872162837837837
+SE22,SE22 · East Dulwich,Southwark,Southwark,51.454444923076935,-0.07237770611439846
+SE23,SE23 · Forest Hill,Lewisham,Lewisham; Southwark,51.44151563999999,-0.049082345599999966
+SE24,SE24 · Herne Hill,Lambeth,Lambeth; Southwark,51.45578450847465,-0.10036954915254245
+SE25,SE25 · South Norwood,Croydon,Croydon,51.397770679748774,-0.07667366562009419
+SE26,SE26 · Sydenham,Bromley,Bromley; Lewisham; Southwark,51.42776007631154,-0.05463899841017485
+SE27,SE27 · West Norwood,Lambeth,Lambeth,51.43064536870027,-0.10243597347480113
+SE28,SE28 · Thamesmead,Bexley,Bexley; Greenwich,51.50192044063925,0.103478993150685
+SE3,"SE3 · Blackheath, Kidbrooke",Greenwich,Greenwich; Lewisham,51.46896813081765,0.02032374465408806
+SE4,SE4 · Brockley,Lewisham,Lewisham; Southwark,51.46100968318964,-0.035172256465517186
+SE5,SE5 · Camberwell,Lambeth,Lambeth; Southwark,51.47390819026051,-0.09146508493771237
+SE6,SE6 · Catford,Lewisham,Lewisham,51.438527383545924,-0.016489409038238693
+SE7,SE7 · Charlton,Greenwich,Greenwich,51.48418818055555,0.0340448287037037
+SE8,SE8 · Deptford,Greenwich,Greenwich; Lewisham; Southwark,51.48199506003433,-0.029595142367066878
+SE9,SE9 · Eltham,Bexley,Bexley; Bromley; Greenwich; Lewisham,51.445069272125735,0.054925832919768346
+SM1,SM1 · Sutton,Sutton,Sutton,51.36712548635821,-0.19280992170818487
+SM2,"SM2 · South Sutton, Belmont",Sutton,Sutton,51.351818483925534,-0.1988045600676818
+SM3,"SM3 · North Cheam, Cheam",Merton,Merton; Sutton,51.371292625329794,-0.21624529287598954
+SM4,SM4 · Morden,Merton,Merton; Sutton,51.39300865576587,-0.1997071617900173
+SM5,SM5 · Carshalton,Sutton,Sutton,51.36877485572848,-0.16903495615275813
+SM6,SM6 · Wallington,Sutton,Sutton,51.361682796296286,-0.14463669312169314
+SM7,SM7 · Banstead,Sutton,Sutton,51.32294499786781,-0.20125638379530914
+SW10,"SW10 · West Brompton, Chelsea",Hammersmith and Fulham,Hammersmith and Fulham; Kensington and Chelsea,51.48367516666664,-0.18275841025641043
+SW11,SW11 · Battersea,Wandsworth,Wandsworth,51.4687546227899,-0.16283474787164365
+SW12,SW12 · Balham,Lambeth,Lambeth; Wandsworth,51.446320567339995,-0.14905973737373746
+SW13,SW13 · Barnes,Richmond upon Thames,Richmond upon Thames,51.476297914209105,-0.2432614477211795
+SW14,"SW14 · Mortlake, East Sheen",Richmond upon Thames,Richmond upon Thames,51.46536534153003,-0.26700081420765015
+SW15,"SW15 · Putney, Roehampton",Kingston upon Thames,Kingston upon Thames; Richmond upon Thames; Wandsworth,51.45695715428563,-0.22859594775510186
+SW16,SW16 · Streatham,Croydon,Croydon; Lambeth; Merton; Wandsworth,51.4212002690317,-0.12924004656319296
+SW17,SW17 · Tooting,Merton,Merton; Wandsworth,51.43106262437562,-0.16527644055944055
+SW18,"SW18 · Wandsworth, Earlsfield",Merton,Merton; Wandsworth,51.451508371980715,-0.19143308615136845
+SW19,"SW19 · Wimbledon, Colliers Wood",Merton,Merton; Wandsworth,51.424166708860675,-0.20282005063291134
+SW1A,"SW1A · Whitehall, Buckingham Palace",Wandsworth,Wandsworth; Westminster,51.50455391034481,-0.13223425517241374
+SW1E,SW1E · Victoria (north),Wandsworth,Wandsworth; Westminster,51.498087862069,-0.13979950574712638
+SW1H,SW1H · St James's Park,Wandsworth,Wandsworth; Westminster,51.49864493406593,-0.13350854945054944
+SW1P,"SW1P · Westminster, Millbank",Wandsworth,Wandsworth; Westminster,51.48978279122347,-0.13273971675531895
+SW1V,"SW1V · Pimlico, Victoria",Wandsworth,Wandsworth; Westminster,51.48950427097907,-0.13999961538461547
+SW1W,"SW1W · Belgravia, Sloane Square",Kensington and Chelsea,Kensington and Chelsea; Wandsworth; Westminster,51.49267247521866,-0.15109908163265307
+SW1X,"SW1X · Belgravia, Knightsbridge",Kensington and Chelsea,Kensington and Chelsea; Wandsworth; Westminster,51.49824335572141,-0.15675141791044783
+SW1Y,SW1Y · St James's,Wandsworth,Wandsworth; Westminster,51.507633475409854,-0.13453626229508195
+SW2,"SW2 · Brixton, Tulse Hill",Lambeth,Lambeth,51.4492765880077,-0.11978567408123807
+SW20,SW20 · Raynes Park,Kingston upon Thames,Kingston upon Thames; Merton,51.410786407017575,-0.2278835315789473
+SW3,"SW3 · Chelsea, Brompton",Kensington and Chelsea,Kensington and Chelsea; Lambeth; Westminster,51.48935730990773,-0.16588452419354877
+SW4,SW4 · Clapham,Lambeth,Lambeth; Wandsworth,51.46096101609436,-0.13646063197424896
+SW5,SW5 · Earl's Court,Kensington and Chelsea,Kensington and Chelsea,51.491612660130706,-0.1918595
+SW6,"SW6 · Fulham, Parsons Green",Hammersmith and Fulham,Hammersmith and Fulham,51.47654337516589,-0.20094908366533906
+SW7,SW7 · South Kensington,Kensington and Chelsea,Kensington and Chelsea; Westminster,51.49629941314552,-0.1769685446009388
+SW8,"SW8 · Vauxhall, South Lambeth",Lambeth,Lambeth; Wandsworth,51.47679578088577,-0.13196746270396284
+SW9,"SW9 · Stockwell, Brixton",Lambeth,Lambeth,51.4693539174406,-0.11388885139318895
+TN14,"TN14 · Shoreham, Otford",Bromley,Bromley,51.298018917383835,0.15716324440619614
+TN16,"TN16 · Westerham, Biggin Hill",Bromley,Bromley,51.2928128703404,0.05197196434359801
+TW1,"TW1 · Twickenham, St Margarets",Hounslow,Hounslow; Richmond upon Thames,51.4510113458647,-0.32536472631578994
+TW10,"TW10 · Ham, Petersham",Kingston upon Thames,Kingston upon Thames; Richmond upon Thames,51.44767413980585,-0.30295776116504874
+TW11,TW11 · Teddington,Richmond upon Thames,Richmond upon Thames,51.42628268581682,-0.3317727594254936
+TW12,TW12 · Hampton,Richmond upon Thames,Richmond upon Thames,51.42297698042704,-0.36973035231316725
+TW13,"TW13 · Feltham, Hanworth",Hounslow,Hounslow; Richmond upon Thames,51.43904669075133,-0.4019038063583816
+TW14,"TW14 · Feltham, Bedfont",Hillingdon,Hillingdon; Hounslow,51.45335463655462,-0.42163135714285727
+TW15,TW15 · Ashford,Hounslow,Hounslow,51.431235511415544,-0.45873043226788424
+TW19,"TW19 · Stanwell, Wraysbury",Hillingdon,Hillingdon; Hounslow,51.454349611398875,-0.49837947668393795
+TW2,"TW2 · Twickenham, Whitton",Hounslow,Hounslow; Richmond upon Thames,51.44638484946244,-0.3543417939068098
+TW3,TW3 · Hounslow,Hounslow,Hounslow; Richmond upon Thames,51.46829981702663,-0.3639610165184243
+TW4,TW4 · Hounslow West,Hounslow,Hounslow; Richmond upon Thames,51.46545884112147,-0.3879800140186924
+TW5,"TW5 · Heston, Cranford",Hounslow,Hounslow,51.48247451499998,-0.3862936700000001
+TW6,TW6 · Heathrow Airport,Hillingdon,Hillingdon; Hounslow,51.470756766129035,-0.44871589516129023
+TW7,TW7 · Isleworth,Hounslow,Hounslow; Richmond upon Thames,51.47286490657892,-0.3360385934210527
+TW8,TW8 · Brentford,Ealing,Ealing; Hounslow,51.487400179962904,-0.3051460519480523
+TW9,"TW9 · Richmond, Kew",Richmond upon Thames,Richmond upon Thames,51.46961876214399,-0.2923522211055275
+UB1,UB1 · Southall,Ealing,Ealing; Hillingdon,51.51538384878053,-0.37347809918699193
+UB10,"UB10 · Hillingdon, Ickenham",Hillingdon,Hillingdon,51.54932437640445,-0.4520588174157299
+UB11,UB11 · Stockley Park,Hillingdon,Hillingdon,51.511494684210525,-0.447246052631579
+UB2,"UB2 · Southall, Norwood Green",Ealing,Ealing; Hillingdon; Hounslow,51.499675434210516,-0.3788754962406015
+UB3,"UB3 · Hayes, Harlington",Hillingdon,Hillingdon,51.50515167274567,-0.4243678500506587
+UB4,"UB4 · Hayes, Yeading",Hillingdon,Hillingdon,51.52598805113635,-0.40855313494318163
+UB5,UB5 · Northolt,Ealing,Ealing; Harrow; Hillingdon,51.54306450595238,-0.3765067380952382
+UB6,"UB6 · Greenford, Perivale",Ealing,Ealing; Harrow,51.53917421976742,-0.3402802872093025
+UB7,"UB7 · West Drayton, Harmondsworth",Hillingdon,Hillingdon,51.50438033069625,-0.4691996534810129
+UB8,"UB8 · Uxbridge, Cowley",Hillingdon,Hillingdon,51.5350687442422,-0.4735704266666643
+UB9,"UB9 · Harefield, Denham",Hillingdon,Hillingdon,51.58645177958238,-0.49232612064965164
+W10,"W10 · North Kensington, Queen's Park",Brent,Brent; Ealing; Hammersmith and Fulham; Kensington and Chelsea; Westminster,51.52318708815026,-0.2166125534682082
+W11,W11 · Notting Hill,Ealing,Ealing; Hammersmith and Fulham; Kensington and Chelsea; Westminster,51.51226912005462,-0.2152875757162346
+W12,W12 · Shepherd's Bush,Ealing,Ealing; Hammersmith and Fulham,51.50836909146338,-0.23958785243902414
+W13,W13 · West Ealing,Ealing,Ealing,51.51300759159663,-0.3212004084033613
+W14,"W14 · West Kensington, Olympia",Hammersmith and Fulham,Hammersmith and Fulham; Kensington and Chelsea,51.49469102028083,-0.21024244929797165
+W1B,"W1B · Regent Street, Portland Place",Westminster,Westminster,51.51437644781145,-0.14094864309764316
+W1C,W1C · Oxford Street (west),Westminster,Westminster,51.51443562411347,-0.1491073191489362
+W1D,"W1D · Soho, Chinatown",Westminster,Westminster,51.513334434097395,-0.13269533237822348
+W1F,"W1F · Soho, Carnaby",Westminster,Westminster,51.5134869204244,-0.13644172679045094
+W1G,W1G · Harley Street,Islington,Islington; Westminster,51.51932665860595,-0.14826583926031303
+W1H,W1H · Marylebone (west),Westminster,Westminster,51.51769878002892,-0.16121160057887107
+W1J,"W1J · Mayfair, Piccadilly",Islington,Islington; Westminster,51.507862415915916,-0.14507744894894906
+W1K,"W1K · Mayfair, Grosvenor Square",Westminster,Westminster,51.511121443052346,-0.1510279612756266
+W1S,"W1S · Mayfair, Savile Row",Westminster,Westminster,51.51121480505407,-0.14239272563176897
+W1T,"W1T · Fitzrovia, Tottenham Court Road",Camden,Camden; Islington; Westminster,51.52029007049899,-0.1367034370932754
+W1U,W1U · Marylebone High Street,Westminster,Westminster,51.518701844859805,-0.1534754467289717
+W1W,"W1W · Fitzrovia, Great Portland Street",Islington,Islington; Westminster,51.51920948792272,-0.14087372785829297
+W2,"W2 · Paddington, Bayswater",Ealing,Ealing; Kensington and Chelsea; Westminster,51.51522355555551,-0.1851988879999998
+W3,W3 · Acton,Ealing,Ealing; Hammersmith and Fulham; Hounslow,51.51106629101894,-0.26752865803108805
+W4,W4 · Chiswick,Ealing,Ealing; Hammersmith and Fulham; Hounslow,51.49117393359375,-0.26413269238281234
+W5,W5 · Ealing,Ealing,Ealing; Hounslow,51.51336733862961,-0.3021881390268122
+W6,W6 · Hammersmith,Hammersmith and Fulham,Hammersmith and Fulham; Hounslow,51.49255705045269,-0.2284335291073738
+W7,W7 · Hanwell,Ealing,Ealing,51.5119041215686,-0.3359744725490194
+W8,W8 · Kensington,Kensington and Chelsea,Kensington and Chelsea,51.50118992587222,-0.19425331540697652
+W9,W9 · Maida Vale,Brent,Brent; Camden; Kensington and Chelsea; Westminster,51.52490563494806,-0.19261755882352957
+WC1A,"WC1A · Holborn, New Oxford Street",Camden,Camden; Islington,51.52028445578246,-0.1200861156462586
+WC1B,WC1B · Bloomsbury,Camden,Camden; Islington,51.51945232051284,-0.12612552564102572
+WC1E,"WC1E · Bloomsbury, UCL",Camden,Camden,51.52172124074076,-0.13282820370370374
+WC1H,WC1H · St Pancras,Camden,Camden; Islington,51.52685748039213,-0.12568019934640537
+WC1N,WC1N · Russell Square,Camden,Camden; Islington,51.52292105882351,-0.11973191544117648
+WC1R,WC1R · Gray's Inn,Camden,Camden,51.51961268354428,-0.11577560759493671
+WC1V,WC1V · High Holborn,Camden,Camden; City of London; Islington,51.518033468085136,-0.11652874468085106
+WC1X,"WC1X · King's Cross, Finsbury",Camden,Camden; Islington,51.526653960244666,-0.11495166666666674
+WC2A,"WC2A · Lincoln's Inn, Chancery Lane",Camden,Camden; City of London; Islington; Westminster,51.51618605309736,-0.11414938053097347
+WC2B,"WC2B · Aldwych, Drury Lane",Camden,Camden; Islington; Westminster,51.51493790285717,-0.12047109142857153
+WC2E,WC2E · Covent Garden,Westminster,Westminster,51.51188312650603,-0.12332328313253013
+WC2H,WC2H · Leicester Square,Camden,Camden; Islington; Westminster,51.51332133141211,-0.12735443515850145
+WC2N,WC2N · Charing Cross,Islington,Islington; Westminster,51.50913455633805,-0.12491583802816897
+WC2R,"WC2R · Somerset House, Strand",Islington,Islington; Westminster,51.511753476190485,-0.11813897142857135
+WD23,WD23 · Bushey,Harrow,Harrow,51.64532134070224,-0.3579816501950587
+WD3,WD3 · Rickmansworth,Hillingdon,Hillingdon,51.64676818437498,-0.4823934203124997
+WD6,WD6 · Borehamwood,Barnet,Barnet,51.65746113395354,-0.27559867441860497
