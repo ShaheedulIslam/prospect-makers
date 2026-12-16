@@ -42,24 +42,24 @@ export default function JourneyLayout() {
         if (current > 0) navigate(STEPS[current - 1].path)
     }
 
+    
     return (
     <>
-      {/* The progress bar with circles and bar in middle. */}
-      <Stepper currentIndex={current} furthestIndex={furthest} />
+        <Stepper currentIndex={current} furthestIndex={furthest} />
 
-      {/* <Outlet /> is the slot where the page matching the URL appears
-          (FinancesPage, DestinationsPage or ResultsPage). */}
-      <Outlet
-        context={{
-          goNext,
-          goBack,
-          // used to know when to hide the back or continue button
-          isFirst: current === 0,
-          isLast: current === STEPS.length - 1,
-        }}
-      />
+        <main className="journey__panel">
+        <Outlet
+            context={{
+            goNext,
+            goBack,
+            isFirst: current === 0,
+            isLast: current === STEPS.length - 1,
+            }}
+        />
+        </main>
     </>
-  )
+    )
+
 
 
 }

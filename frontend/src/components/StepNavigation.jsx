@@ -24,7 +24,7 @@ export default function StepNavigation({ canContinue = true }) {
       {/* Continue shows on every step except the last.
           A page can disable it by passing canContinue={false}. */}
       {!isLast && (
-        <button type="button" onClick={goNext} disabled={!canContinue}>
+        <button type="button" className="step-navigation__continue" onClick={goNext} disabled={!canContinue}>
           Continue
         </button>
       )}
