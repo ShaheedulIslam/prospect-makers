@@ -18,7 +18,7 @@ def health_check():
 
 @app.route('/api/demo', methods=['GET'])
 def demo():
-    text = request.args.get("text", "hey there, this is a test message!")
+    text = request.args.get("text", "the default message")
     return jsonify({"result": shout_message(text)}), 200
 
 
