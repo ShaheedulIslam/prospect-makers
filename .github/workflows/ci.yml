@@ -1,0 +1,39 @@
+name: CI
+
+# When to run: on every pull request, and on pushes to main
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest          # a fresh Linux machine for this job
+    defaults:
+      run:
+        working-directory: frontend # every `run:` below starts in frontend/
+    steps:
+      - uses: actions/checkout@v4   # download the repo onto the machine
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: frontend/.nvmrc            # same Node as local (24)
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci                 # install exactly what the lockfile says
+      - run: npm run lint
+      - run: npm test
+
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.15'    # match `python --version` in your .venv
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -v
