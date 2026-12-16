@@ -28,7 +28,14 @@ CREATE TABLE district (
 
 -- ============================================================
 -- 03 rent (Shaheedul)  -- references district
--- TODO: paste CREATE TABLE rent here
+CREATE TABLE rent (
+    id             SERIAL PRIMARY KEY,
+    district_code  TEXT NOT NULL REFERENCES district(code),
+    bedrooms       TEXT NOT NULL
+        CHECK (bedrooms IN ('room', 'studio', 'one_bed', 'two_bed', 'three_bed')),
+    monthly_rent   INTEGER NOT NULL CHECK (monthly_rent > 0),
+    UNIQUE (district_code, bedrooms)
+);
 -- ============================================================
 
 
