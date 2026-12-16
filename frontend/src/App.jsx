@@ -20,6 +20,7 @@ function App() {
         <Route path="/destinations" element={<DestinationsPage />} />
         <Route path="/results" element={<ResultsPage />} />
       </Route>
+      <Route path="/demo" element={<DemoPage />} />
     </Routes>
       
   )
