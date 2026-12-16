@@ -1,48 +1,67 @@
-backend:
+name: CI
+
+# When to run: on every pull request, and on pushes to main
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest          # a fresh Linux machine for this job
+    defaults:
+      run:
+        working-directory: frontend # every `run:` below starts in frontend/
+    steps:
+      - uses: actions/checkout@v4   # download the repo onto the machine
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: frontend/.nvmrc            # same Node as local (24)
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci                 # install exactly what the lockfile says
+      - run: npm run lint
+      - run: npm test
+
+  backend:
     runs-on: ubuntu-latest
 
     # start a fresh test database for this job
     services:
-        postgres:
-            image: postgres:15
-            env:
-                POSTGRES_USER: postgres
-                POSTGRES_PASSWORD: ci_test_only
-                POSTGRES_DB: prospect_test
-            ports:
-                - 5432:5432
-
-            # wait until postgres is ready to accept connections
-            options: >-
-                --health-cmd "pg_isready -U postgres -d prospect_test"
-                --health-interval 5s
-                --health-timeout 5s
-                --health-retries 10
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: ci_test_only
+          POSTGRES_DB: prospect_test
+        ports:
+          - 5432:5432
+        # wait until postgres is ready to accept connections
+        options: >-
+          --health-cmd "pg_isready -U postgres -d prospect_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
 
     # psql and psycopg both use these connection settings
     env:
-        PGHOST: localhost
-        PGPORT: "5432"
-        PGUSER: postgres
-        PGPASSWORD: ci_test_only
-        PGDATABASE: prospect_test
+      PGHOST: localhost
+      PGPORT: '5432'
+      PGUSER: postgres
+      PGPASSWORD: ci_test_only
+      PGDATABASE: prospect_test
 
     defaults:
-        run:
-            working-directory: backend
-
+      run:
+        working-directory: backend
     steps:
-        - uses: actions/checkout@v4
-
-        - uses: actions/setup-python@v5
-          with:
-              python-version: "3.15"
-              cache: pip
-              cache-dependency-path: backend/requirements.txt
-
-        - run: python -m pip install -r requirements.txt
-
-        - name: Create the test tables
-          run: psql -X -v ON_ERROR_STOP=1 -f sql/schema.sql
-
-        - run: python -m pytest -v
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.15'
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - name: Create the test tables
+        run: psql -X -v ON_ERROR_STOP=1 -f sql/schema.sql
+      - run: python -m pytest -v
