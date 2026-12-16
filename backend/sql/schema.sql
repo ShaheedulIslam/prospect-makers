@@ -2,9 +2,16 @@
 
 -- ============================================================
 -- 01 app_user (Ben)
--- TODO: paste CREATE TABLE app_user here
 -- ============================================================
 
+-- Emails must be lowercased in application code before saving or looking up.
+
+CREATE TABLE app_user (
+    id             SERIAL PRIMARY KEY,
+    email          TEXT NOT NULL UNIQUE,
+    password_hash  TEXT NOT NULL,
+    created_at     TIMESTAMPTZ NOT NULL DEFAULT now()
+);
 
 -- ============================================================
 -- 02 district (Llani)
