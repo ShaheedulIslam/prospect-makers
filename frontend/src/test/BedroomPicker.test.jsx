@@ -2,10 +2,10 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import BedroomPicker from '../components/BedroomPicker'
 
-it('shows exactly four home types, in order', () => {
+it('shows exactly five home types, in order', () => {
     render(<BedroomPicker value="one_bed" onChange={vi.fn()} />)
     const labels = screen.getAllByRole('option').map((option) => option.textContent)
-    expect(labels).toEqual(['Room', 'Studio', '1 bedroom', '2 bedrooms'])
+    expect(labels).toEqual(['Room', 'Studio', '1 bedroom', '2 bedrooms', '3 bedrooms'])
 })
 
 it('shows the value it is given', () => {
@@ -27,7 +27,7 @@ it('sends the database code for each choice', async () => {
     await userEvent.selectOptions(select, '2 bedrooms')
     expect(onChange).toHaveBeenLastCalledWith('two_bed')
 
-    await userEvent.selectOptions(select, '3 bedroom')
+    await userEvent.selectOptions(select, '3 bedrooms')
     expect(onChange).toHaveBeenLastCalledWith('three_bed')
 })
 
