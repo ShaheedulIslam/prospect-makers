@@ -5,6 +5,8 @@ import App from '../App'
 
 async function openDestinations() {
   render(<MemoryRouter><App /></MemoryRouter>)
+  // Continue is disabled until there's a budget, so fill it in first
+  await userEvent.type(screen.getByLabelText(/monthly rent budget/i), '1800')
   await userEvent.click(screen.getByText('Continue'))
 }
 
