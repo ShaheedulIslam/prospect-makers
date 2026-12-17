@@ -26,11 +26,13 @@ it('sends the database code for each choice', async () => {
 
     await userEvent.selectOptions(select, '2 bedrooms')
     expect(onChange).toHaveBeenLastCalledWith('two_bed')
+
+    await userEvent.selectOptions(select, '3 bedroom')
+    expect(onChange).toHaveBeenLastCalledWith('three_bed')
 })
 
-it('leaves three and four bed out of the dropdown', () => {
+it('four bed out of the dropdown', () => {
     render(<BedroomPicker value="one_bed" onChange={vi.fn()} />)
     const values = screen.getAllByRole('option').map((option) => option.value)
-    expect(values).not.toContain('three_bed')
     expect(values).not.toContain('four_plus_bed')
 })
