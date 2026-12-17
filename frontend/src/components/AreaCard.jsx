@@ -8,13 +8,33 @@ export default function NeighbourhoodCard({ district, rank }) {
 
   return (
     <li className={rank === 1 ? 'card card--first' : 'card'}>
-      <span className="card__rank">{rank}</span>
-      <img src={src} alt={`Photo of ${name}`}
-           onError={(e) => { e.currentTarget.src = '/images/placeholder.jpg' }} />
-      <h2>{name}</h2>
-      <p>{district.weekly_minutes} travel per week</p>
-      <p>{district.weekly_distance_km} km per week</p>
-      <p>{district.monthly_rent}</p>
+      <img
+        className="card__image"
+        src={district.image_url}
+        alt={`Photo of ${name}`}
+        onError={(e) => {
+          e.currentTarget.onerror = null   // stops a loop if the placeholder is missing too
+          e.currentTarget.src = '/images/placeholder.jpg'
+        }}
+      />
+      <div className="card__body">
+        <span className="card__rank">{rank}</span>
+        <h2 className="card__name">{name}</h2>
+        <dl className="card__stats">
+          <div>
+            <dt>Travel per week</dt>
+            <dd>{formatWeeklyTime(district.weekly_minutes)}</dd>
+          </div>
+          <div>
+            <dt>Distance per week</dt>
+            <dd>{district.weekly_distance_km} km</dd>
+          </div>
+          <div>
+            <dt>Average rent</dt>
+            <dd>{formatRent(district.monthly_rent)}</dd>
+          </div>
+        </dl>
+      </div>
     </li>
   )
 }
