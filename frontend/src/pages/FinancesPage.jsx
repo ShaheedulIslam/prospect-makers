@@ -14,7 +14,7 @@ export default function FinancesPage() {
     return (
         <section>
             <h1>FINANCES WOULD GO HERE</h1>
-                        <BudgetInput value={budget} onChange={setBudget} />
+            <BudgetInput value={budget} onChange={setBudget} />
             <BedroomPicker value={bedrooms} onChange={setBedrooms} />
             <StepNavigation canContinue={canContinue} />
         </section>
