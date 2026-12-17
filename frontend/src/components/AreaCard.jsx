@@ -2,7 +2,7 @@
 // the card for how an area / district is displayed
 // i.e. whitechapel, e1 ranked first --> 2 hours of travel a week and average rent of £1000
 
-export default function NeighbourhoodCard({ district, rank }) {
+export default function AreaCard({ district, rank }) {
   const name = district.display_name ?? district.code   // missing name falls back to the code
   const src = district.image_url 
 
