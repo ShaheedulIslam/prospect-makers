@@ -36,6 +36,20 @@ CREATE TABLE rent (
     monthly_rent   INTEGER NOT NULL CHECK (monthly_rent > 0),
     UNIQUE (district_code, bedrooms)
 );
+
+-- ============================================================
+-- district_image  -- references district
+-- One photo per district. image_url is a path to a file we serve ourselves
+-- (frontend/public/images/london/), never the picture itself.
+-- credit, licence and source_url are needed to show the photographer's attribution.
+CREATE TABLE district_image (
+    district_code TEXT PRIMARY KEY REFERENCES district(code) ON DELETE CASCADE,
+    image_url     TEXT NOT NULL,
+    alt_text      TEXT NOT NULL,
+    credit        TEXT NOT NULL,
+    licence       TEXT NOT NULL,
+    source_url    TEXT NOT NULL
+);
 -- ============================================================
 
 

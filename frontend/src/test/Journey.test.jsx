@@ -28,7 +28,7 @@ it('hides Back on the first step and Continue on the last', async () => {
   await userEvent.click(screen.getByText('Add destination'))
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
 
-  expect(screen.getByText(/results would go here/i)).toBeInTheDocument()
+  expect(screen.getByRole('heading', { name: /areas for your journeys/i })).toBeInTheDocument()
   expect(screen.queryByRole('button', { name: /continue/i })).not.toBeInTheDocument()
 })
 

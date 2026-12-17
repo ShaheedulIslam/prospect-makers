@@ -3,6 +3,7 @@ import { useOutletContext } from 'react-router'
 import DestinationForm from '../components/DestinationForm/DestinationForm'
 import StepNavigation from '../components/StepNavigation'
 
+
 export default function LocationsPage() {
   const { destinations, setDestinations } = useOutletContext()
   const [editing, setEditing] = useState(null)

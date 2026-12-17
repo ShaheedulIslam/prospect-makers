@@ -10,11 +10,17 @@ def find_districts_with_rent(db, bedrooms):
             district.borough,
             district.latitude,
             district.longitude,
-            rent.monthly_rent
+            rent.monthly_rent,
+            district_image.image_url,
+            district_image.alt_text,
+            district_image.credit,
+            district_image.licence
         FROM district
         LEFT JOIN rent
             ON rent.district_code = district.code
             AND rent.bedrooms = %s
+        LEFT JOIN district_image
+            ON district_image.district_code = district.code
         ORDER BY district.code
         """,
         [bedrooms],  # fills the %s above
@@ -29,6 +35,10 @@ def find_districts_with_rent(db, bedrooms):
 #         "latitude": Decimal("51.517386"),
 #         "longitude": Decimal("-0.059352"),
 #         "monthly_rent": 1675,  # None if there is no matching rent
+#         "image_url": "/images/london/03.jpg",  # None if the district has no image
+#         "alt_text": "Buckingham Palace",
+#         "credit": "Diliff",
+#         "licence": "CC BY-SA 3.0",
 #     },
 #     ...
 # ]
