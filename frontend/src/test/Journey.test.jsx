@@ -3,6 +3,10 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router'
 import App from '../App'
 
+afterEach(() => {
+  vi.unstubAllGlobals()
+})
+
 // start the app at a given url, with no real browser involved
 function renderAt(path) {
   return render(
@@ -23,6 +27,9 @@ it('redirects / to the finances step', () => {
 })
 
 it('hides Back on the first step and Continue on the last', async () => {
+    // the results step asks the backend for districts, so give it a fake answer
+  const district = { code: 'E1', display_name: 'E1 · Whitechapel', weekly_minutes: 150, weekly_distance_km: 42.5, monthly_rent: 1675 }
+  vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, status: 200, json: async () => ({ districts: [district] }) }))
   renderAt('/finances')
   expect(screen.queryByRole('button', { name: /back/i })).not.toBeInTheDocument()
 
@@ -34,7 +41,7 @@ it('hides Back on the first step and Continue on the last', async () => {
   await userEvent.click(screen.getByText('Add destination'))
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
 
-  expect(screen.getByRole('heading', { name: /areas for your journeys/i })).toBeInTheDocument()
+  expect(await screen.findByRole('heading', { name: /areas for your journeys/i })).toBeInTheDocument()
   expect(screen.queryByRole('button', { name: /continue/i })).not.toBeInTheDocument()
 })
 
