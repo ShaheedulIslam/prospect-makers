@@ -1,0 +1,85 @@
+.stepper {
+  --done: #16a34a;
+  --current: #3b6cf4;
+  --idle: #d1d5db;
+  --idle-text: #9ca3af;
+  --label: #111827;
+
+  display: flex;
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  isolation: isolate;       /* keeps the bar behind the circles, above the page */
+  counter-reset: step;      /* start counting steps at 0 */
+}
+
+/* each step: the label, with the circle placed above it */
+.stepper__step {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--idle-text);
+  counter-increment: step;  /* 1, 2, 3 for each <li> */
+}
+
+.stepper__step a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* the circle: upcoming look by default (white, grey outline, grey number) */
+.stepper__step::after {
+  content: counter(step);
+  order: -1;                /* circle first, label below */
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--idle);
+  background: #fff;         /* opaque, so it hides the bar behind it */
+  color: var(--idle-text);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 40px;        /* 44px minus the two 2px borders */
+  text-align: center;
+}
+
+/* the bar, from this step's centre back to the previous step's centre */
+.stepper__step + .stepper__step::before {
+  content: '';
+  position: absolute;
+  top: 21px;
+  right: 50%;
+  width: 100%;
+  height: 3px;
+  background: var(--idle);
+  z-index: -1;
+}
+
+/* complete: green circle with a tick */
+.stepper__step--complete { color: var(--label); }
+.stepper__step--complete::after {
+  content: '✓';
+  background: var(--done);
+  border-color: var(--done);
+  color: #fff;
+}
+
+/* current: blue circle with its number */
+.stepper__step--current { color: var(--label); font-weight: 500; }
+.stepper__step--current::after {
+  background: var(--current);
+  border-color: var(--current);
+  color: #fff;
+}
+
+/* the bar is green up to every step the user has reached */
+.stepper__step + .stepper__step--complete::before,
+.stepper__step + .stepper__step--current::before {
+  background: var(--done);
+}

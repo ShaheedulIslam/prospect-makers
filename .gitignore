@@ -26,3 +26,6 @@ htmlcov/
 
 # VS Code
 .vscode/
+
+AGENTS.md
+CLAUDE.md

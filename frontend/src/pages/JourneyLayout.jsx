@@ -1,0 +1,65 @@
+import { useState } from 'react'
+import { Navigate, Outlet, useLocation, useNavigate } from 'react-router'
+import Stepper from '../components/Stepper'
+import { STEPS } from '../steps'
+
+//this is the frame around the whole journey
+// it works out which step the user is at
+// how far along the steps we are
+// lets us control exactly how to go back and forth
+
+// use location returns the current url
+
+// use navigate lets us go to a different url
+
+
+export default function JourneyLayout() {
+
+    const [furthest, setFurthest] = useState(0)
+    const { pathname } = useLocation()
+    const navigate = useNavigate()
+
+    // our url should match out steps name
+    const current = STEPS.findIndex((s) => s.path === pathname)
+
+    //below prevents skipping ahead if the user types /[STEPNAME] into the url
+    if (current > furthest) return <Navigate to={STEPS[furthest].path} replace />
+
+    //defining the next and back functionality (i.e. we have to newly define what is the furthest step we are at
+    // and we have to ensure a valid move is being made)
+    function goNext() {
+        //never let it go past the final step
+        const next = Math.min(current + 1, STEPS.length - 1)
+
+        //checking in the scenario that we have been going back and are not returning to og position
+        setFurthest((f) => Math.max(f, next))
+
+        navigate(STEPS[next].path)
+
+    }
+
+    function goBack() {
+        if (current > 0) navigate(STEPS[current - 1].path)
+    }
+
+    
+    return (
+    <>
+        <Stepper currentIndex={current} furthestIndex={furthest} />
+
+        <main className="journey__panel">
+        <Outlet
+            context={{
+                goNext,
+                goBack,
+                isFirst: current === 0,
+                isLast: current === STEPS.length - 1,
+            }}
+        />
+        </main>
+    </>
+    )
+
+
+
+}
