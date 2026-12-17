@@ -1,9 +1,36 @@
+// Sample of what POST /api/recommendations returns in "districts", already in ranked order
+// (fewest weekly minutes first). Used until the page is wired to the real API (ticket 17).
+// Rents are the real studio rents from backend/data/rent.csv. E9 has no name and no rent
+// on purpose, so we can see how the card copes with missing data.
 export const districts = [
-  { code: 'E1', display_name: 'E1 · Whitechapel, Spitalfields', borough: 'Tower Hamlets',
-    weekly_minutes: 150, weekly_distance_km: 42.5, monthly_rent: 1450,
-    image_url: '/images/placeholder.jpg', journey_source: 'estimate' },
-  { code: 'E2', display_name: null, borough: 'Tower Hamlets',
-    weekly_minutes: 185, weekly_distance_km: 51.2, monthly_rent: null,
-    image_url: null, journey_source: 'estimate' },
-  // add more entries to reach ten
+  { code: 'E1', display_name: 'E1 · Whitechapel, Spitalfields', borough: 'City of London',
+    weekly_minutes: 150, weekly_distance_km: 42.5, monthly_rent: 1675, journey_source: 'estimate',
+    image_url: '/images/london/01.jpg', credit: 'Diliff', licence: 'CC BY-SA 3.0' },
+  { code: 'E2', display_name: 'E2 · Bethnal Green, Haggerston', borough: 'Hackney',
+    weekly_minutes: 185, weekly_distance_km: 51.2, monthly_rent: 1400, journey_source: 'estimate',
+    image_url: '/images/london/02.jpg', credit: 'Diliff', licence: 'CC BY-SA 3.0' },
+  { code: 'E3', display_name: 'E3 · Bow, Bromley-by-Bow', borough: 'Newham',
+    weekly_minutes: 212, weekly_distance_km: 58.9, monthly_rent: 1450, journey_source: 'estimate',
+    image_url: '/images/london/03.jpg', credit: 'Diliff', licence: 'CC BY-SA 3.0' },
+  { code: 'EC1V', display_name: 'EC1V · Old Street, Finsbury', borough: 'Hackney',
+    weekly_minutes: 240, weekly_distance_km: 63.4, monthly_rent: 1400, journey_source: 'estimate',
+    image_url: '/images/london/04.jpg', credit: 'Diliff', licence: 'CC BY-SA 3.0' },
+  { code: 'E14', display_name: 'E14 · Canary Wharf, Poplar', borough: 'Tower Hamlets',
+    weekly_minutes: 260, weekly_distance_km: 70.1, monthly_rent: 1800, journey_source: 'estimate',
+    image_url: '/images/london/05.jpg', credit: 'King of Hearts', licence: 'CC BY-SA 4.0' },
+  { code: 'E8', display_name: 'E8 · Hackney, Dalston', borough: 'Hackney',
+    weekly_minutes: 275, weekly_distance_km: 72.8, monthly_rent: 1400, journey_source: 'estimate',
+    image_url: '/images/london/06.jpg', credit: 'Colin and Kim Hansen', licence: 'CC BY-SA 4.0' },
+  { code: 'N1', display_name: 'N1 · Angel, Islington', borough: 'Camden',
+    weekly_minutes: 300, weekly_distance_km: 79.6, monthly_rent: 1425, journey_source: 'estimate',
+    image_url: '/images/london/07.jpg', credit: 'Diego Delso', licence: 'CC BY-SA 4.0' },
+  { code: 'SE1', display_name: 'SE1 · Bankside, South Bank', borough: 'Lambeth',
+    weekly_minutes: 330, weekly_distance_km: 84.3, monthly_rent: 1650, journey_source: 'estimate',
+    image_url: '/images/london/08.jpg', credit: 'Daniel Case', licence: 'CC BY-SA 3.0' },
+  { code: 'SE10', display_name: 'SE10 · Greenwich', borough: 'Greenwich',
+    weekly_minutes: 360, weekly_distance_km: 91.7, monthly_rent: 1225, journey_source: 'estimate',
+    image_url: '/images/london/09.jpg', credit: 'Eric Pouhier', licence: 'CC BY-SA 3.0' },
+  { code: 'E9', display_name: null, borough: 'Hackney',
+    weekly_minutes: 395, weekly_distance_km: 96.0, monthly_rent: null, journey_source: 'estimate',
+    image_url: '/images/london/10.jpg', credit: 'Diliff', licence: 'CC BY-SA 3.0' },
 ]

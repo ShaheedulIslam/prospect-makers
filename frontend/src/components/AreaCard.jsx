@@ -4,7 +4,6 @@ import { formatWeeklyTime, formatRent } from '../utils/format'
 
 export default function AreaCard({ district, rank }) {
   const name = district.display_name ?? district.code   // missing name falls back to the code
-  const src = district.image_url 
 
   return (
     <li className={rank === 1 ? 'card card--first' : 'card'}>
@@ -13,8 +12,8 @@ export default function AreaCard({ district, rank }) {
         src={district.image_url}
         alt={`Photo of ${name}`}
         onError={(e) => {
-          e.currentTarget.onerror = null   // stops a loop if the placeholder is missing too
-          e.currentTarget.src = '/images/placeholder.jpg'
+          e.currentTarget.onerror = null   // stops a loop if the fallback is missing too
+          e.currentTarget.src = '/images/london/01.jpg'
         }}
       />
       <div className="card__body">

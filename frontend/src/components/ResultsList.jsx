@@ -1,4 +1,4 @@
-import NeighbourhoodCard from './AreaCard'
+import AreaCard from './AreaCard'
 import './ResultsList.css'
 // districts is going to be an array of json objects which we can define exactly later on
 
