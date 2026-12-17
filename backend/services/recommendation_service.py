@@ -1,5 +1,6 @@
 
-from services.candidate_service import BEDROOM_TYPES
+from services.candidate_service import BEDROOM_TYPES, get_candidates
+from services.ranking_service import rank_districts
 
 MODES = ("transit", "walking", "cycling", "driving")
 
@@ -54,3 +55,22 @@ def validate_search(data):
                 errors[name + "." + field] = "Must be a number"
 
     return errors
+
+
+# Takes a search that has already been checked with validate_search.
+# Gets the districts, ranks them, and tidies them up ready to send as JSON.
+# The budget isn't used here, because it doesn't change the ranking.
+def get_recommendations(db, data):
+    candidates = get_candidates(db, data["bedrooms"])
+    ranked = rank_districts(candidates, data["destinations"])
+
+    # the database gives coordinates as Decimals, so turn them into normal numbers
+    for district in ranked["districts"]:
+        district["latitude"] = float(district["latitude"])
+        district["longitude"] = float(district["longitude"])
+
+    return {
+        "districts": ranked["districts"],
+        "skipped": ranked["skipped"],
+        "considered": len(candidates),
+    }
