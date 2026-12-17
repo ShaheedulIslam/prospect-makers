@@ -1,4 +1,4 @@
-
+import { formatWeeklyTime, formatRent } from '../utils/format'
 // the card for how an area / district is displayed
 // i.e. whitechapel, e1 ranked first --> 2 hours of travel a week and average rent of £1000
 

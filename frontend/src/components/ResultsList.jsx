@@ -8,7 +8,7 @@ export default function ResultsList({ districts }) {
   return (
     <section>
       <h1>{heading}</h1>
-      <ol>
+      <ol className="results-list">
         {districts.map((d, i) => (
           <AreaCard key={d.code} district={d} rank={i + 1} />
         ))}
