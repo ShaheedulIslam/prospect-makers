@@ -1,0 +1,28 @@
+.destination-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.destination-form .address-search {
+  margin: 0;
+  max-width: none;
+}
+
+.destination-form input:not([type="checkbox"]),
+.destination-form select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0.3rem;
+}
+
+.destinations article {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.destinations article button + button,
+.destination-form > div:last-child button + button {
+  margin-left: 0.4rem;
+}
