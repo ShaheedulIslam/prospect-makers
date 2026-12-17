@@ -12,6 +12,7 @@ def rank_districts(candidates, destinations, get_journey=estimate_journey):
     for district in candidates:
         total_minutes = 0
         total_km = 0
+        sources = []  # new: where each journey time came from
         complete = True
 
         for destination in destinations:
@@ -25,6 +26,8 @@ def rank_districts(candidates, destinations, get_journey=estimate_journey):
             if journey is None:
                 complete = False
                 break
+
+            sources.append(journey["source"])  # new
 
             # a return trip counts twice (there and back)
             trips = destination["visits_per_week"]
@@ -42,6 +45,13 @@ def rank_districts(candidates, destinations, get_journey=estimate_journey):
         result = dict(district)
         result["weekly_minutes"] = total_minutes
         result["weekly_distance_km"] = round(total_km, 2)
+
+        # new: if every journey came from the same place, say so. Otherwise say "mixed"
+        if len(set(sources)) == 1:
+            result["journey_source"] = sources[0]
+        else:
+            result["journey_source"] = "mixed"
+
         ranked.append(result)
 
     # fewest minutes first, then shortest distance, then district code

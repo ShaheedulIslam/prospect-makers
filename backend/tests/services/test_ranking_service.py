@@ -152,3 +152,9 @@ def test_results_keep_the_rent_and_district_details():
 
     assert result["districts"][0]["monthly_rent"] == 1450
     assert result["districts"][0]["display_name"] == "E1"
+
+
+def test_results_say_where_the_journey_times_came_from():
+    result = rank_districts([make_district("E1")], [make_destination()], fake_journey)
+
+    assert result["districts"][0]["journey_source"] == "estimate"
