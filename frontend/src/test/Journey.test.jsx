@@ -12,6 +12,11 @@ function renderAt(path) {
   )
 }
 
+// continue is disabled until there's a budget, so tests that move on fill it in first
+async function enterBudget(amount = '1800') {
+  await userEvent.type(screen.getByLabelText(/monthly rent budget/i), amount)
+}
+
 it('redirects / to the finances step', () => {
   renderAt('/')
   expect(screen.getByText(/finances would go here/i)).toBeInTheDocument()
@@ -21,6 +26,7 @@ it('hides Back on the first step and Continue on the last', async () => {
   renderAt('/finances')
   expect(screen.queryByRole('button', { name: /back/i })).not.toBeInTheDocument()
 
+  await enterBudget()
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
 
@@ -30,6 +36,8 @@ it('hides Back on the first step and Continue on the last', async () => {
 
 it('goes back a step and marks it as the current step', async () => {
   renderAt('/finances')
+
+  await enterBudget()
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
   await userEvent.click(screen.getByRole('button', { name: /back/i }))
 
@@ -40,4 +48,31 @@ it('goes back a step and marks it as the current step', async () => {
 it('stops the user skipping ahead by typing a later url', () => {
   renderAt('/results')
   expect(screen.getByText(/finances would go here/i)).toBeInTheDocument()
+})
+
+// budget and home type are stored in journey layout, so they survive changing step
+it('keeps the budget and home type after going forward and back', async () => {
+  renderAt('/finances')
+  await enterBudget()
+  await userEvent.selectOptions(screen.getByLabelText(/type of home/i), 'Studio')
+
+  await userEvent.click(screen.getByRole('button', { name: /continue/i }))
+  await userEvent.click(screen.getByRole('button', { name: /back/i }))
+
+  expect(screen.getByLabelText(/monthly rent budget/i)).toHaveValue('1800')
+  expect(screen.getByLabelText(/type of home/i)).toHaveValue('studio')
+})
+
+it('disables continue until a budget is entered', async () => {
+  renderAt('/finances')
+  expect(screen.getByRole('button', { name: /continue/i })).toBeDisabled()
+
+  await enterBudget()
+  expect(screen.getByRole('button', { name: /continue/i })).toBeEnabled()
+})
+
+it('stops the user continuing with an invalid budget', async () => {
+  renderAt('/finances')
+  await enterBudget('0')
+  expect(screen.getByRole('button', { name: /continue/i })).toBeDisabled()
 })

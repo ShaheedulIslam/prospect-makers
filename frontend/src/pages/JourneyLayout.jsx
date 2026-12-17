@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Navigate, Outlet, useLocation, useNavigate } from 'react-router'
 import Stepper from '../components/Stepper'
 import { STEPS } from '../steps'
+import {DEFAULT_BEDROOMS} from '../bedrooms'
 
 //this is the frame around the whole journey
 // it works out which step the user is at
@@ -16,6 +17,11 @@ import { STEPS } from '../steps'
 export default function JourneyLayout() {
 
     const [furthest, setFurthest] = useState(0)
+
+       // search answers live here so they aren't lost when we change step
+    const [budget, setBudget] = useState('')
+    const [bedrooms, setBedrooms] = useState(DEFAULT_BEDROOMS)
+
     const { pathname } = useLocation()
     const navigate = useNavigate()
 
@@ -54,6 +60,10 @@ export default function JourneyLayout() {
                 goBack,
                 isFirst: current === 0,
                 isLast: current === STEPS.length - 1,
+                budget,
+                setBudget,
+                bedrooms,
+                setBedrooms,
             }}
         />
         </main>
