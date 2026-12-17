@@ -16,6 +16,8 @@ import {DEFAULT_BEDROOMS} from '../bedrooms'
 
 export default function JourneyLayout() {
 
+    // keep saved stops when the user switches between steps
+    const [destinations, setDestinations] = useState([])
     const [furthest, setFurthest] = useState(0)
 
        // search answers live here so they aren't lost when we change step
@@ -28,8 +30,14 @@ export default function JourneyLayout() {
     // our url should match out steps name
     const current = STEPS.findIndex((s) => s.path === pathname)
 
+    // deleting the last stop should also lock the results link and browser history
+    let unlocked = furthest
+    if (destinations.length === 0 && furthest === 2) {
+        unlocked = 1
+    }
+
     //below prevents skipping ahead if the user types /[STEPNAME] into the url
-    if (current > furthest) return <Navigate to={STEPS[furthest].path} replace />
+    if (current > unlocked) return <Navigate to={STEPS[unlocked].path} replace />
 
     //defining the next and back functionality (i.e. we have to newly define what is the furthest step we are at
     // and we have to ensure a valid move is being made)
@@ -51,11 +59,13 @@ export default function JourneyLayout() {
     
     return (
     <>
-        <Stepper currentIndex={current} furthestIndex={furthest} />
+        <Stepper currentIndex={current} furthestIndex={unlocked} />
 
         <main className="journey__panel">
         <Outlet
             context={{
+                destinations,
+                setDestinations,
                 goNext,
                 goBack,
                 isFirst: current === 0,

@@ -28,6 +28,10 @@ it('hides Back on the first step and Continue on the last', async () => {
 
   await enterBudget()
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
+  await userEvent.type(screen.getByLabelText('Destination name'), 'Work')
+  await userEvent.click(screen.getByText('Use an example destination'))
+  await userEvent.click(screen.getByText('Canary Wharf Station, London'))
+  await userEvent.click(screen.getByText('Add destination'))
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
 
   expect(screen.getByRole('heading', { name: /areas for your journeys/i })).toBeInTheDocument()
@@ -39,6 +43,10 @@ it('goes back a step and marks it as the current step', async () => {
 
   await enterBudget()
   await userEvent.click(screen.getByRole('button', { name: /continue/i }))
+  await userEvent.type(screen.getByLabelText('Destination name'), 'Work')
+  await userEvent.click(screen.getByText('Use an example destination'))
+  await userEvent.click(screen.getByText('Canary Wharf Station, London'))
+  await userEvent.click(screen.getByText('Add destination'))
   await userEvent.click(screen.getByRole('button', { name: /back/i }))
 
   expect(screen.getByText(/finances would go here/i)).toBeInTheDocument()
