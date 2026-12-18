@@ -23,7 +23,7 @@ async function enterBudget(amount = '1800') {
 
 it('redirects / to the finances step', () => {
   renderAt('/')
-  expect(screen.getByText(/finances would go here/i)).toBeInTheDocument()
+  expect(screen.getByRole('heading', { name: /finances/i })).toBeInTheDocument()
 })
 
 it('hides Back on the first step and Continue on the last', async () => {
@@ -56,13 +56,13 @@ it('goes back a step and marks it as the current step', async () => {
   await userEvent.click(screen.getByText('Add destination'))
   await userEvent.click(screen.getByRole('button', { name: /back/i }))
 
-  expect(screen.getByText(/finances would go here/i)).toBeInTheDocument()
+  expect(screen.getByRole('heading', { name: /finances/i })).toBeInTheDocument()
   expect(screen.getByText('Finances').closest('li')).toHaveAttribute('aria-current', 'step')
 })
 
 it('stops the user skipping ahead by typing a later url', () => {
   renderAt('/results')
-  expect(screen.getByText(/finances would go here/i)).toBeInTheDocument()
+  expect(screen.getByRole('heading', { name: /finances/i })).toBeInTheDocument()
 })
 
 // budget and home type are stored in journey layout, so they survive changing step
