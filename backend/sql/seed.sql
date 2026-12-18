@@ -21,7 +21,7 @@ SELECT d.code, '/images/london/' || LPAD(p.n::text, 2, '0') || '.jpg',
 FROM (SELECT code, (row_number() OVER (ORDER BY code) - 1) % 10 + 1 AS n FROM district) d
 JOIN london_photo p ON p.n = d.n;
 
--- TODO: uncomment once the rent table is in schema.sql
--- \copy rent (district_code, bedrooms, monthly_rent) FROM 'data/rent.csv' WITH (FORMAT csv, HEADER true)
+-- TODO: uncomment once the rent table is in schema.sql (DONE) 17/12/2026
+\copy rent (district_code, bedrooms, monthly_rent) FROM 'data/rent.csv' WITH (FORMAT csv, HEADER true)
 
 COMMIT;
